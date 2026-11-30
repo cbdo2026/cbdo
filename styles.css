@@ -825,3 +825,19 @@ main {
 .programme-download a:hover {
   text-decoration: underline;
 }
+
+/* Scientific programme and abstracts */
+.scientific-programme { padding: 1.5rem 0; }
+.scientific-links { margin: 1rem 0; }
+.chairs-table { min-width: 560px; }
+.chairs-table th { background: var(--surface-2); }
+.chairs-table tbody th { font-weight: 600; background: var(--surface); }
+.chairs-table tbody tr:last-child > * { border-bottom: 0; }
+.abstract-section { margin-top: 1.5rem; scroll-margin-top: calc(var(--topbar-height) + 1rem); }
+.abstract-section h2, .abstracts-intro h2 { margin-top: 0; color: var(--primary); }
+.abstract-section ul { padding-left: 1.25rem; margin-bottom: 0; }
+.abstract-section li { margin: .65rem 0; overflow-wrap: anywhere; }
+.abstract-section ul.numerada { list-style: none; padding-left: 0; }
+.abstract-section .num { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--muted); }
+.abstract-section a, .abstract-jump a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+.abstract-jump { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; }
