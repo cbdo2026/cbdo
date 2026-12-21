@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificates &amp; Photos – CBDO 2026</title>
+  <meta name="description" content="Download participation certificates and view photos from the XXIII Brazilian Colloquium on Orbital Dynamics (CBDO 2026).">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>XXIII Brazilian Colloquium on Orbital Dynamics</span>
+    </div>
+  </div>
+
+  <div id="sidebar-placeholder"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Certificates &amp; Photos</h1>
+        <p>Thank you for your participation and valuable contributions to the success of CBDO 2026.</p>
+      </div>
+    </section>
+
+    <section class="section resource-section" id="certificates" aria-labelledby="certificates-title">
+      <div class="container">
+        <div class="card highlight">
+          <h2 id="certificates-title">Participation Certificates</h2>
+          <p>Certificates of participation in CBDO 2026 are now available. Select your participation category to access the corresponding folder and download your certificate.</p>
+
+          <div class="certificate-grid">
+            <a class="button" href="https://drive.google.com/drive/folders/14KnZgg2QBtrO1Hxow4Hg4XYt2bp2A8vf?usp=sharing" target="_blank" rel="noopener noreferrer">Invited speakers</a>
+            <a class="button" href="https://drive.google.com/drive/folders/1qY1ZJJiAvDVyr56uszd1CIs6NFtOyUZ7?usp=sharing" target="_blank" rel="noopener noreferrer">Oral presentations</a>
+            <a class="button" href="https://drive.google.com/drive/folders/1Fml2Fb-ZALnqLl9NZWLqLY8Vcf9OYPAs?usp=sharing" target="_blank" rel="noopener noreferrer">Poster presentations</a>
+            <a class="button" href="https://drive.google.com/drive/folders/14xmwZsph0CH4pYuDKkeWqacMUNLylOVq?usp=sharing" target="_blank" rel="noopener noreferrer">Attended as a listener</a>
+          </div>
+
+          <p class="resource-contact">If you experience any issues accessing or downloading your certificate, please contact the Organising Committee at <a href="mailto:cbdo2026@gmail.com">cbdo2026@gmail.com</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section resource-section" id="photos" aria-labelledby="photos-title">
+      <div class="container">
+        <div class="card highlight">
+          <h2 id="photos-title">Conference Photos</h2>
+          <p>Browse and download photos from the XXIII CBDO using the link below.</p>
+          <div class="hero-actions">
+            <a class="button" href="https://fundacaougb-my.sharepoint.com/:f:/g/personal/andersonribeiro_ugb_edu_br/IgBFe0x59eU3SqQqlzCVStVHAVZTRA5VnIdCEbPdkCXd4qA?e=QDMyie" target="_blank" rel="noopener noreferrer">View conference photos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script>
+    async function loadFragment(id, file) {
+      const el = document.getElementById(id);
+      const res = await fetch(file);
+      el.innerHTML = await res.text();
+    }
+
+    Promise.all([
+      loadFragment('sidebar-placeholder', 'sidebar.html'),
+      loadFragment('footer-placeholder', 'footer.html')
+    ]).then(() => {
+      // Resolve section links after the shared header and footer have loaded.
+      const target = document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView({ behavior: 'instant' });
+    });
+  </script>
+</body>
+</html>

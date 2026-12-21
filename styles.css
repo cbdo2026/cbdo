@@ -841,3 +841,28 @@ main {
 .abstract-section .num { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--muted); }
 .abstract-section a, .abstract-jump a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
 .abstract-jump { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; }
+
+/* Post-conference resources */
+.conference-resources { padding: 2rem 0 0; }
+.resource-section { padding: 0.75rem 0; scroll-margin-top: calc(var(--topbar-height) + 1rem); }
+.resource-section h2 { margin: 0 0 0.75rem; color: var(--primary); }
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1.25rem 0;
+}
+.certificate-grid a { text-align: center; }
+.certificate-grid a:hover,
+.resource-section .button:hover,
+.conference-resources .button:hover { color: var(--primary); }
+.resource-contact a {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .certificate-grid { grid-template-columns: 1fr; }
+  .resource-section { scroll-margin-top: 1rem; }
+}
